@@ -7,10 +7,15 @@ Streamlit backtest for the Global Defensive Multi-Asset Portfolio. Choose one of
 Team Members
 
 Rodrigo Carvalho — 62487
+
 Afonso Nobre — 62474
+
 Tiago Sá — 78344
+
 João Cardoso — 62478
+
 Vasco Sousa Coutinho - 62453
+
 Tommaso Marcello Vantaggiato - 73265
 
 ## Run locally
