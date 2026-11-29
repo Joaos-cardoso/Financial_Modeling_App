@@ -16,8 +16,11 @@ Vasco Sousa Coutinho - 62453
 
 Tommaso Marcello Vantaggiato - 73265
 
-**Live Application**
+
+## Live Application
+
 Current version
+
 Application: [Open the live Streamlit app](https://group-bk-portfolio-simulator.streamlit.app/).
 
 ## Run locally
