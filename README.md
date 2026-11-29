@@ -4,6 +4,15 @@
 
 Streamlit backtest for the Global Defensive Multi-Asset Portfolio. Choose one of the four short/long moving-average pairs from the Group BK notebook. The default pair is 50/200. Compare the resulting portfolio against equal-weight VT/BND/GLD and 60% VT / 40% BND benchmarks over the same USD history.
 
+Team Members
+
+Rodrigo Carvalho — 62487
+Afonso Nobre — 62474
+Tiago Sá — 78344
+João Cardoso — 62478
+Vasco Sousa Coutinho - 62453
+Tommaso Marcello Vantaggiato - 73265
+
 ## Run locally
 
 ```sh
