@@ -72,21 +72,19 @@ def format_metrics(table, formats):
     return table.style.format(formats, na_rep="—")
 
 
-st.title("Group BK Portfolio Simulator")
-st.write("Explore how a moving-average trend rule changes the performance of a global stock, bond and gold portfolio.")
-st.caption("Historical backtest · 31 Dec 2009 to 31 Dec 2025 · USD · Net of modeled trading costs")
+intro, controls = st.columns([3, 2], gap="large", vertical_alignment="center")
+with intro:
+    st.title("Group BK Portfolio Simulator")
+    st.write("Compare a trend-following portfolio of global stocks, U.S. bonds and gold with two benchmarks.")
+    st.caption("31 Dec 2009 to 31 Dec 2025 · USD · Net of modeled trading costs")
 
-with st.sidebar:
-    st.header("Strategy assumption")
-    windows = st.selectbox(
-        "Moving-average windows (trading days)", SMA_WINDOWS,
-        index=SMA_WINDOWS.index(BASELINE), format_func=scenario_label,
-    )
-    st.caption("Shorter windows generally respond faster to price changes.")
-    st.divider()
-    st.markdown("**Portfolio holdings**")
-    st.markdown("VT · Global equities  \nBND · U.S. aggregate bonds  \nGLD · Gold")
-    st.caption("Each ETF targets one-third when its trend signal is on. Any remaining allocation goes to cash.")
+with controls:
+    with st.container(border=True):
+        windows = st.selectbox(
+            "Moving-average windows (trading days)", SMA_WINDOWS,
+            index=SMA_WINDOWS.index(BASELINE), format_func=scenario_label,
+        )
+        st.caption("Choose a pair to update the backtest. Both benchmarks use fixed allocations.")
 
 try:
     with st.spinner("Loading historical market data…"):
@@ -138,6 +136,8 @@ with st.expander("Benchmark-relative metrics"):
 
 with st.expander("Backtest methodology"):
     st.markdown(
+        "- The portfolio uses VT for global equities, BND for U.S. aggregate bonds and GLD for gold. "
+        "Any unallocated weight goes to cash.\n"
         "- Daily adjusted ETF closes come from Yahoo Finance. A session is included when all three ETFs have prices. "
         "The 2009 data warms up the moving averages.\n"
         "- On the last common trading day of each month, the strategy uses the previous close’s signal. "
