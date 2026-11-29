@@ -29,7 +29,7 @@ The app reads Yahoo Finance adjusted closes and FRED DGS3MO, so the first run ne
 
 ## Deploy on Streamlit Community Cloud
 
-Create an app in [Streamlit Community Cloud](https://share.streamlit.io/) with this GitHub repository, the `main` branch and `app.py` as the entry point. Use Python 3.12. No app secrets are required. GitHub and Streamlit access can be granted to reviewers through the respective sharing settings.
+Create an app in [Streamlit Community Cloud]([https://share.streamlit.io/](https://group-bk-portfolio-simulator.streamlit.app/)) with this GitHub repository, the `main` branch and `app.py` as the entry point. Use Python 3.12. No app secrets are required. GitHub and Streamlit access can be granted to reviewers through the respective sharing settings.
 
 ## Notebook conventions
 
